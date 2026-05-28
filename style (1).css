@@ -1,0 +1,116 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#111;
+  color:white;
+  padding:20px;
+}
+
+.container{
+  max-width:500px;
+  margin:auto;
+}
+
+.card{
+  background:#1e1e1e;
+  padding:25px;
+  border-radius:15px;
+  margin-top:20px;
+}
+
+.logo{
+  font-size:60px;
+  text-align:center;
+}
+
+h1,h2{
+  text-align:center;
+  color:orange;
+  margin-bottom:15px;
+}
+
+.welcome{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+input,
+select,
+button{
+  width:100%;
+  padding:14px;
+  margin-top:12px;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+}
+
+input,
+select{
+  background:white;
+  color:black;
+}
+
+button{
+  background:orange;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.hidden{
+  display:none;
+}
+
+.expense-item{
+  background:#2b2b2b;
+  padding:15px;
+  border-radius:10px;
+  margin-top:10px;
+}
+
+.action-buttons{
+  display:flex;
+  gap:10px;
+  margin-top:10px;
+}
+
+.edit-btn{
+  background:#0099ff;
+  color:white;
+}
+
+.delete-btn{
+  background:red;
+  color:white;
+}
+
+.summary{
+  background:#222;
+  padding:20px;
+  border-radius:12px;
+  margin-top:20px;
+  line-height:2;
+}
+
+.profit{
+  color:#00ff90;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.history-card{
+  background:#2b2b2b;
+  padding:15px;
+  border-radius:10px;
+  margin-top:15px;
+}
+
+.sales-title{
+  margin-top:25px;
+}

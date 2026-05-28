@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Ishan Fast Food</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN PAGE -->
+    <div class="card" id="loginPage">
+
+      <div class="logo">🍚</div>
+
+      <h1>Ishan Fast Food</h1>
+
+      <p class="welcome">
+        Owner Login
+      </p>
+
+      <input
+        type="text"
+        id="username"
+        placeholder="Username"
+      >
+
+      <input
+        type="password"
+        id="password"
+        placeholder="Password"
+      >
+
+      <button onclick="login()">
+        Login
+      </button>
+
+    </div>
+
+    <!-- HOME PAGE -->
+    <div class="card hidden" id="homePage">
+
+      <div class="logo">🍚</div>
+
+      <h1>Ishan Fast Food</h1>
+
+      <p class="welcome">
+        Welcome Owner 👋
+      </p>
+
+      <button onclick="openCalculator()">
+        Calculate Today's Profit
+      </button>
+
+      <button onclick="openHistory()">
+        View Saved Reports
+      </button>
+
+      <button onclick="logout()">
+        Logout
+      </button>
+
+    </div>
+
+    <!-- CALCULATOR PAGE -->
+    <div class="card hidden" id="calculatorPage">
+
+      <h2>Today's Spend</h2>
+
+      <input
+        type="text"
+        id="expenseName"
+        placeholder="Expense Name"
+      >
+
+      <input
+        type="number"
+        id="expenseAmount"
+        placeholder="Amount"
+      >
+
+      <select id="expenseType">
+
+        <option value="Hand Cash">
+          Hand Cash
+        </option>
+
+        <option value="Shop Cash">
+          Shop Income Cash
+        </option>
+
+      </select>
+
+      <button onclick="addExpense()">
+        Add Expense
+      </button>
+
+      <div id="expenseList"></div>
+
+      <h2 class="sales-title">
+        Customer Sales
+      </h2>
+
+      <input
+        type="number"
+        id="salesAmount"
+        placeholder="Enter Sales Amount"
+      >
+
+      <button onclick="calculateProfit()">
+        Calculate Profit
+      </button>
+
+      <button onclick="goHome()">
+        Back
+      </button>
+
+    </div>
+
+    <!-- RESULT PAGE -->
+    <div class="card hidden" id="resultPage">
+
+      <h2>Today's Report</h2>
+
+      <p id="todayDate"></p>
+
+      <div id="reportExpenses"></div>
+
+      <div class="summary">
+
+        <p id="shopExpense"></p>
+
+        <p id="handExpense"></p>
+
+        <p id="customerSales"></p>
+
+        <p id="actualSales"></p>
+
+        <p class="profit" id="finalProfit"></p>
+
+      </div>
+
+      <button onclick="saveReport()">
+        Save Report
+      </button>
+
+      <button onclick="openCalculator()">
+        Back
+      </button>
+
+      <button onclick="goHome()">
+        Home
+      </button>
+
+    </div>
+
+    <!-- HISTORY PAGE -->
+    <div class="card hidden" id="historyPage">
+
+      <h2>Saved Reports</h2>
+
+      <div id="historyList"></div>
+
+      <button onclick="goHome()">
+        Back To Home
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- FIREBASE + SCRIPT -->
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
